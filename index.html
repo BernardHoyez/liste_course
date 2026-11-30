@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>liste_course</title>
+<meta name="theme-color" content="#2e7d32">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon192.png">
+<link rel="apple-touch-icon" href="icon192.png">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><h1>🛒 liste_course</h1>
+<nav><button data-tab="cur" class="on">Courante</button><button data-tab="sav">Listes</button></nav></header>
+<main>
+<section id="cur">
+ <form id="f"><input id="in" placeholder="Ex : 2 kg pommes, lait, 3 yaourts" autocomplete="off" enterkeyhint="send">
+ <button type="button" id="mic" title="Dicter">🎤</button><button title="Ajouter">＋</button></form>
+ <p class="hint">Dictée : séparez les articles par « et », « puis » ou une pause. Dites « valider » pour terminer.</p>
+ <div class="row"><label class="btn">📄 Importer un texte<input type="file" id="file" accept=".txt,text/plain" hidden></label>
+ <button id="clr">Vider</button></div>
+ <p id="cnt"></p><div id="list"></div>
+ <button id="val" class="big">✔ Valider la liste</button>
+</section>
+<section id="sav" hidden>
+ <div class="row"><input id="q" type="search" placeholder="Rechercher une liste ou un article"><button id="qmic">🎤</button></div>
+ <div id="res"></div>
+</section>
+</main>
+<dialog id="dlg"><h3>Nom de la liste</h3>
+ <div class="row"><input id="nm"><button id="nmic">🎤</button></div>
+ <div class="row"><button id="ok" class="big">Enregistrer</button><button id="no">Annuler</button></div>
+ <p class="hint">Fichier .txt : dossier Documents (si le navigateur le permet) ou Téléchargements.</p>
+</dialog>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body></html>
